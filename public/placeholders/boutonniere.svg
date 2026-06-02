@@ -1,0 +1,14 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#EED7C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#g1)"/>
+  <path d="M600 180C669 265 714 337 732 417C753 511 739 589 690 650C634 721 575 735 510 692C434 642 398 561 401 450C404 350 454 265 533 188C556 168 578 156 600 180Z" fill="#E8B98E"/>
+  <path d="M598 225C649 291 681 350 694 413C708 483 701 541 671 586C633 643 590 657 542 631C486 602 459 545 461 465C463 395 489 327 537 265C553 244 573 229 598 225Z" fill="#FFF7F0"/>
+  <path d="M600 402C675 414 727 442 763 490" stroke="#8A6349" stroke-opacity="0.7" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="601" cy="396" r="74" fill="#EED0B9" fill-opacity="0.65"/>
+  <text x="76" y="820" fill="#8A6349" fill-opacity="0.78" font-family="Georgia, serif" font-size="54" letter-spacing="4">BOUTONNIERE PLACEHOLDER</text>
+</svg>

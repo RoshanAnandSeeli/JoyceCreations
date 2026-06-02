@@ -1,0 +1,7 @@
+<svg width="1200" height="980" viewBox="0 0 1200 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="980" rx="68" fill="#F1DFD1"/>
+  <circle cx="340" cy="284" r="160" fill="#FFF9F5" fill-opacity="0.76"/>
+  <circle cx="840" cy="712" r="230" fill="#C9956C" fill-opacity="0.16"/>
+  <path d="M218 686C332 516 467 430 620 430C776 430 907 510 1002 668C891 822 771 898 642 898C503 898 358 820 218 686Z" fill="#FFFFFF" fill-opacity="0.5"/>
+  <text x="88" y="900" fill="#7E563D" fill-opacity="0.8" font-family="Georgia, serif" font-size="64" letter-spacing="5">GALLERY 02</text>
+</svg>

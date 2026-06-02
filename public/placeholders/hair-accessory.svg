@@ -1,0 +1,15 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#EED7C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#g1)"/>
+  <path d="M290 570C400 460 520 408 640 418C760 428 867 482 950 580" stroke="#B98960" stroke-width="24" stroke-linecap="round"/>
+  <path d="M350 560C440 490 530 456 620 462C708 468 788 512 850 590" stroke="#FFFFFF" stroke-opacity="0.74" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="420" cy="540" r="34" fill="#E8C2A4"/>
+  <circle cx="600" cy="486" r="40" fill="#FFF8F3" stroke="#C7966E" stroke-width="10"/>
+  <circle cx="780" cy="548" r="34" fill="#E8C2A4"/>
+  <text x="76" y="820" fill="#8A6349" fill-opacity="0.78" font-family="Georgia, serif" font-size="54" letter-spacing="4">HAIR ACCESSORY PLACEHOLDER</text>
+</svg>

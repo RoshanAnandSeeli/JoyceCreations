@@ -1,0 +1,14 @@
+<svg width="1000" height="1200" viewBox="0 0 1000 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="120" y1="60" x2="880" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#F0DDCF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1200" rx="56" fill="url(#g1)"/>
+  <path d="M260 540C260 470 314 416 384 416H616C686 416 740 470 740 540V682C740 794 650 886 538 886H462C350 886 260 794 260 682V540Z" fill="#E6B894"/>
+  <path d="M330 506C355 470 398 448 446 448H554C602 448 645 470 670 506V688C670 752 618 804 554 804H446C382 804 330 752 330 688V506Z" fill="#FFF9F4"/>
+  <path d="M350 388C398 338 447 312 500 312C553 312 602 338 650 388" stroke="#C9966C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M400 300C422 258 453 232 500 220C547 232 578 258 600 300" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="16" stroke-linecap="round"/>
+  <text x="76" y="1110" fill="#8A6349" fill-opacity="0.78" font-family="Georgia, serif" font-size="56" letter-spacing="4">FLOWER BASKET PLACEHOLDER</text>
+</svg>

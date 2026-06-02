@@ -1,0 +1,24 @@
+<svg width="1200" height="1600" viewBox="0 0 1200 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="120" y1="120" x2="1080" y2="1500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="0.48" stop-color="#F7E7DA"/>
+      <stop offset="1" stop-color="#E7C6AA"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 440) rotate(90) scale(780 520)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1600" rx="72" fill="url(#g1)"/>
+  <rect width="1200" height="1600" rx="72" fill="url(#g2)"/>
+  <circle cx="930" cy="250" r="180" fill="#FFF9F5" fill-opacity="0.6"/>
+  <circle cx="290" cy="1320" r="260" fill="#C7966E" fill-opacity="0.14"/>
+  <path d="M280 1080C390 900 510 780 676 760C839 741 974 812 1050 930C901 1118 748 1218 560 1240C436 1254 334 1218 280 1080Z" fill="#FFFFFF" fill-opacity="0.54"/>
+  <path d="M410 1015C470 918 560 860 670 852C762 845 844 882 896 954C806 1066 698 1134 576 1144C500 1150 446 1128 410 1015Z" fill="#D9B291" fill-opacity="0.26"/>
+  <path d="M538 744C532 642 578 563 660 520C749 567 790 652 783 762C733 795 682 813 628 816C588 818 559 799 538 744Z" fill="#FFF8F2"/>
+  <path d="M600 480C638 520 677 550 726 562C704 588 671 604 626 609C592 613 563 606 538 587C563 553 582 518 600 480Z" fill="#F1D2BE"/>
+  <path d="M615 420C614 388 626 359 649 339C670 359 681 387 680 420C664 433 648 441 632 443C624 444 617 436 615 420Z" fill="#C58D63"/>
+  <rect x="74" y="74" width="1052" height="1452" rx="58" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="90" y="1510" fill="#6D4932" fill-opacity="0.74" font-family="Georgia, serif" font-size="72" letter-spacing="6">JOYCE CREATIONS</text>
+</svg>

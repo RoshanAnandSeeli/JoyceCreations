@@ -1,0 +1,14 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#F0DCC7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#g1)"/>
+  <circle cx="598" cy="432" r="214" fill="#F9F0E7" stroke="#D9B391" stroke-width="28"/>
+  <circle cx="598" cy="432" r="130" fill="#FFFDFC" stroke="#E2C3AA" stroke-width="16"/>
+  <path d="M426 596C478 560 538 544 598 544C658 544 718 560 770 596" stroke="#C89C71" stroke-width="20" stroke-linecap="round"/>
+  <path d="M436 260C484 220 540 200 598 200C656 200 712 220 760 260" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="18" stroke-linecap="round"/>
+  <text x="82" y="820" fill="#8A6349" fill-opacity="0.78" font-family="Georgia, serif" font-size="54" letter-spacing="4">RING PLATE PLACEHOLDER</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#EDD2BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#g1)"/>
+  <circle cx="286" cy="240" r="120" fill="#F7E3D2"/>
+  <circle cx="438" cy="250" r="142" fill="#EBC0A5"/>
+  <circle cx="610" cy="238" r="130" fill="#FFF8F5"/>
+  <circle cx="788" cy="252" r="150" fill="#E0B28D"/>
+  <path d="M560 720C496 658 470 580 478 487C538 515 582 548 612 588C640 551 680 521 736 490C749 591 723 668 660 726C628 737 594 737 560 720Z" fill="#8E5E44" fill-opacity="0.28"/>
+  <path d="M618 580C564 552 506 520 442 500C470 460 519 430 588 413C629 403 667 409 705 430C673 462 647 522 618 580Z" fill="#FFFFFF" fill-opacity="0.5"/>
+  <text x="76" y="820" fill="#8A6349" fill-opacity="0.78" font-family="Georgia, serif" font-size="54" letter-spacing="4">BRIDAL BOUQUET PLACEHOLDER</text>
+</svg>
